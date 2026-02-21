@@ -1,0 +1,14 @@
+menu-title: "&8Paramètres AOT"
+menu-rows: 3
+
+items:
+  vitesse:
+    slot: 11
+    material: FEATHER
+    name: "&bBoost de Vitesse"
+    command: "effect give %player% speed 60 1"
+  spawn:
+    slot: 15
+    material: COMPASS
+    name: "&eRetour au Spawn"
+    command: "spawn"
